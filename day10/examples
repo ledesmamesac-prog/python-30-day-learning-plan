@@ -1,0 +1,39 @@
+# Example scripts for Day 10: Functions and Modules
+
+# Example 1: Defining a simple function
+def greet(name):
+    return f"Hello, {name}!"
+
+# Example 2: Function with default parameters
+def power(base, exponent=2):
+    return base ** exponent
+
+# Example 3: Function returning multiple values
+def get_stats(numbers):
+    return min(numbers), max(numbers), sum(numbers) / len(numbers)
+
+# Example 4: Using a module (math)
+import math
+
+def calculate_circle_area(radius):
+    return math.pi * (radius ** 2)
+
+# Example 5: Lambda function
+square = lambda x: x ** 2
+
+# Example 6: Function as a parameter
+def apply_function(func, value):
+    return func(value)
+
+# Example 7: Recursive function
+def factorial(n):
+    if n == 0:
+        return 1
+    else:
+        return n * factorial(n - 1)
+
+# Example 8: Using a function from another module
+from datetime import datetime
+
+def current_time():
+    return datetime.now().strftime("%Y-%m-%d %H:%M:%S")

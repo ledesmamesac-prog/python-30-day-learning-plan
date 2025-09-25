@@ -1,0 +1,42 @@
+# Example scripts for Day 4: Functions and Scope
+
+# Example 1: Defining a simple function
+def greet(name):
+    return f"Hello, {name}!"
+
+# Example 2: Function with default parameters
+def power(base, exponent=2):
+    return base ** exponent
+
+# Example 3: Function with variable number of arguments
+def add_numbers(*args):
+    return sum(args)
+
+# Example 4: Function returning multiple values
+def get_user_info():
+    name = "Alice"
+    age = 30
+    return name, age
+
+# Example 5: Scope of variables
+def scope_example():
+    x = 10  # Local variable
+    def inner_function():
+        nonlocal x  # Accessing the nonlocal variable
+        x += 5
+        return x
+    return inner_function()
+
+# Example 6: Lambda function
+square = lambda x: x ** 2
+
+# Example 7: Using a function as an argument
+def apply_function(func, value):
+    return func(value)
+
+# Example 8: Recursive function
+def factorial(n):
+    if n == 0:
+        return 1
+    else:
+        return n * factorial(n - 1)

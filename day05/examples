@@ -1,0 +1,41 @@
+# Example scripts for Day 5: Functions and Scope
+
+# Example 1: Basic Function Definition
+def greet(name):
+    return f"Hello, {name}!"
+
+# Example 2: Function with Default Parameter
+def greet_with_default(name="World"):
+    return f"Hello, {name}!"
+
+# Example 3: Function Returning Multiple Values
+def calculate_area_and_perimeter(length, width):
+    area = length * width
+    perimeter = 2 * (length + width)
+    return area, perimeter
+
+# Example 4: Using Global Variables
+global_var = "I am global!"
+
+def use_global():
+    return global_var
+
+# Example 5: Nested Functions
+def outer_function():
+    def inner_function():
+        return "I am inside the inner function!"
+    return inner_function()
+
+# Example 6: Lambda Function
+square = lambda x: x ** 2
+
+# Example 7: Function as a Parameter
+def apply_function(func, value):
+    return func(value)
+
+# Example 8: Recursive Function
+def factorial(n):
+    if n == 0:
+        return 1
+    else:
+        return n * factorial(n - 1)

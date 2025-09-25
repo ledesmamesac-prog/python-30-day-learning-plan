@@ -1,0 +1,40 @@
+# Exercise 1: Print "Hello, World!"
+# Write a Python program that prints "Hello, World!" to the console.
+
+print("Hello, World!")
+
+# Exercise 2: Basic Arithmetic
+# Create a program that takes two numbers as input and prints their sum, difference, product, and quotient.
+
+num1 = float(input("Enter first number: "))
+num2 = float(input("Enter second number: "))
+
+print("Sum:", num1 + num2)
+print("Difference:", num1 - num2)
+print("Product:", num1 * num2)
+print("Quotient:", num1 / num2)
+
+# Exercise 3: Variable Assignment
+# Create a program that assigns values to variables and prints them.
+
+name = "Alice"
+age = 30
+height = 5.5
+
+print("Name:", name)
+print("Age:", age)
+print("Height:", height)
+
+# Exercise 4: String Manipulation
+# Write a program that takes a string input and prints it in uppercase and lowercase.
+
+input_string = input("Enter a string: ")
+print("Uppercase:", input_string.upper())
+print("Lowercase:", input_string.lower())
+
+# Exercise 5: List Operations
+# Create a list of your favorite fruits and print each fruit using a loop.
+
+fruits = ["Apple", "Banana", "Cherry", "Date"]
+for fruit in fruits:
+    print(fruit)

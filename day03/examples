@@ -1,0 +1,39 @@
+# Example scripts for Day 3: Control Flow in Python
+
+# Example 1: If-Else Statement
+age = 18
+if age >= 18:
+    print("You are an adult.")
+else:
+    print("You are a minor.")
+
+# Example 2: Elif Statement
+temperature = 30
+if temperature > 30:
+    print("It's a hot day.")
+elif temperature < 10:
+    print("It's a cold day.")
+else:
+    print("It's a pleasant day.")
+
+# Example 3: For Loop
+for i in range(5):
+    print(f"Iteration {i}")
+
+# Example 4: While Loop
+count = 0
+while count < 5:
+    print(f"Count is {count}")
+    count += 1
+
+# Example 5: Break and Continue
+for num in range(10):
+    if num == 5:
+        break  # Exit the loop when num is 5
+    if num % 2 == 0:
+        continue  # Skip even numbers
+    print(num)  # This will print only odd numbers less than 5
+
+# Example 6: List Comprehension with Conditional
+squares = [x**2 for x in range(10) if x % 2 == 0]
+print(squares)  # Prints squares of even numbers from 0 to 9
